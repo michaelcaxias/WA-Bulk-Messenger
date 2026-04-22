@@ -2,6 +2,9 @@
 
 Chrome extension for WhatsApp Web that captures visible group member phone numbers while the user scrolls the `Search members` modal, then lets the user compose one fixed message and dispatch it sequentially to the captured numbers.
 
+<img width="377" height="376" alt="image" src="https://github.com/user-attachments/assets/21f993ed-b7c2-43da-9bee-a91f1885243e" />
+
+
 ## Development
 
 ```bash
