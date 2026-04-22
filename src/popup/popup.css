@@ -1,0 +1,128 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 360px;
+  min-height: 220px;
+  background: #111b21;
+  color: #e9edef;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#app {
+  width: 100%;
+}
+
+[data-zapscript-popup="card"] {
+  background: #202c33;
+  border: 1px solid #2a3942;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+  padding: 16px;
+}
+
+[data-zapscript-popup="title"] {
+  color: #25d366;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+[data-zapscript-popup="count"] {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+[data-zapscript-popup="status"] {
+  background: #111b21;
+  border: 1px solid #2a3942;
+  border-radius: 999px;
+  color: #aebac1;
+  display: inline-flex;
+  font-size: 12px;
+  margin-bottom: 14px;
+  padding: 6px 10px;
+}
+
+[data-zapscript-popup="field"] {
+  display: block;
+  margin-bottom: 14px;
+}
+
+[data-zapscript-popup="field-label"] {
+  color: #8696a0;
+  display: block;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+[data-zapscript-popup="message-input"] {
+  background: #111b21;
+  border: 1px solid #2a3942;
+  border-radius: 12px;
+  box-sizing: border-box;
+  color: #e9edef;
+  min-height: 96px;
+  padding: 12px;
+  resize: vertical;
+  width: 100%;
+}
+
+[data-zapscript-popup="actions"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+[data-zapscript-popup="actions"] button {
+  appearance: none;
+  background: #111b21;
+  border: 1px solid #2a3942;
+  border-radius: 999px;
+  color: #e9edef;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 10px 12px;
+}
+
+[data-zapscript-popup="actions"] button[data-action="confirm-capture"],
+[data-zapscript-popup="actions"] button[data-action="start-dispatch"],
+[data-zapscript-popup="actions"] button[data-action="resume-dispatch"] {
+  background: #25d366;
+  border-color: #25d366;
+  color: #111b21;
+}
+
+[data-zapscript-popup="actions"] button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+[data-zapscript-popup="stats"] {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 14px;
+}
+
+[data-zapscript-popup="stats"] div,
+[data-zapscript-popup="current-recipient"] {
+  background: #111b21;
+  border: 1px solid #2a3942;
+  border-radius: 12px;
+  color: #cfd6da;
+  font-size: 12px;
+  padding: 10px;
+}
+
+[data-zapscript-popup="current-recipient"] {
+  margin-bottom: 14px;
+  word-break: break-word;
+}
