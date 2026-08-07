@@ -3,7 +3,7 @@ import { attachChromeRuntimeBridge, createRuntime } from '../../src/content-scri
 
 function createModalHtml(numbers) {
   return `
-    <div data-testid="confirm-popup" aria-label="Search members">
+    <div data-testid="confirm-popup">
       ${numbers
         .map(
           (number, index) => `
