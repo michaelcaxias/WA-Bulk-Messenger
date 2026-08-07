@@ -8,7 +8,7 @@ describe('selectors', () => {
 
   test('finds the search members modal', () => {
     document.body.innerHTML = `
-      <div data-testid="confirm-popup" aria-label="Search members"></div>
+      <div data-testid="confirm-popup"></div>
     `;
 
     expect(findMembersModal()).not.toBeNull();
@@ -16,7 +16,7 @@ describe('selectors', () => {
 
   test('extracts visible numbers from title and side column nodes', () => {
     document.body.innerHTML = `
-      <div data-testid="confirm-popup" aria-label="Search members">
+      <div data-testid="confirm-popup">
         <div data-testid="list-item-1">
           <div data-testid="cell-frame-container">
             <div data-testid="cell-frame-title">
@@ -39,7 +39,7 @@ describe('selectors', () => {
 
   test('preserves repeated visible matches for caller-level deduplication', () => {
     document.body.innerHTML = `
-      <div data-testid="confirm-popup" aria-label="Search members">
+      <div data-testid="confirm-popup">
         <div data-testid="list-item-1">
           <div data-testid="cell-frame-container">
             <div aria-colindex="1">

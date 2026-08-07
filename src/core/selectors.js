@@ -1,4 +1,4 @@
-export const MEMBERS_MODAL_SELECTOR = '[data-testid="confirm-popup"][aria-label="Search members"]';
+export const MEMBERS_MODAL_SELECTOR = '[data-testid="confirm-popup"]';
 
 export const VISIBLE_NUMBER_SELECTOR = `
   [data-testid^="list-item-"] [data-testid="cell-frame-container"] [data-testid="cell-frame-title"] span[title^="+"],
